@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Kavana! 👋
 
-<!--
-**its-Kavana6675/its-Kavana6675** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE(Artificial Intelligence & Machine Learning Engineering Student)
 
-Here are some ideas to get you started:
+I'm an engineering student passionate about technology, problem-solving, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring programming, developing projects, and discovering how technology can solve real-world problems.
+
+###  Tech Stack & Skills
+
+- **Languages:** Python, C
+- **Tools:** Git, GitHub, VS Code, Google Colab, Jupiter
+- **Currently Exploring:** Data Structures & Algorithms, Open Source Development
+
+###  Projects
+
+- **Project Blackbox – Financial Mystery Detector**
+  - A project focused on analysing simulated financial transactions to identify unusual spending patterns, potential financial risks, and hidden trends.
+
+###  Currently Learning
+
+- Data Structures & Algorithms
+- Python Programming
+- Java Programming
+- Open Source Development
+
+###  My Goal
+
+To become a skilled engineer by learning, building meaningful projects, and contributing to the tech community.
