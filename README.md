@@ -24,6 +24,12 @@ I enjoy exploring programming, developing projects, and discovering how technolo
 - Java Programming
 - Open Source Development
 
+## 🌐 Connect With Me
+
+<a href="https://www.linkedin.com/in/kavana-nayak-230a4a372/">LinkedIn</a> |
+<a href="https://github.com/its-Kavana6675">GitHub</a> |
+<a href="mailto:kavananayak40@gmail.com">Email</a>
+
 ###  My Goal
 
 To become a skilled engineer by learning, building meaningful projects, and contributing to the tech community.
