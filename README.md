@@ -23,6 +23,19 @@ I enjoy exploring programming, developing projects, and discovering how technolo
 - Python Programming
 - Java Programming
 - Open Source Development
+🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/kavana-nayak-230a4a372/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/its-Kavana6675">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:kavananayak40@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
 ###  My Goal
 
